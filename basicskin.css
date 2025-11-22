@@ -1,0 +1,500 @@
+/* ---------------------------------------------------------------------------------------------------------------------
+                      STARDUST is a free skin made by Ana Codes for the RPG community.
+------------------------------------------------------------------------------------------------------------------------
+You can use my skin as a base or take parts of it for your own skin but include me in your credits.
+Any problems with the codes, send an ask to tumblr.
+--------------------------------------------------------------------------------------------------------------------- */
+ 
+/* ///////////////////////// ACCENTS = EDITABLE ZONE ///////////////////////// */
+ 
+:root {
+  /* Wrap size */
+    --wsize: 1110px;
+  /* Imagenes - Images */
+    --img-1: url(https://via.placeholder.com/1110x440.png); /* Header */
+    --img-2: url(https://via.placeholder.com/437x200.png); /* Bienvenida - Welcome */
+    --img-3: url(https://via.placeholder.com/380x235.png); /* Estadisticas - Statistics */
+    --img-4: url(https://i.imgur.com/7uh9ORQ.png); /* Fondo del titulo de los post || Post title background */
+    --img-5: url(https://i.imgur.com/7uh9ORQ.png); /* Fondo del perfil || Profile background */
+  /* Paleta de fondos - Background palette */
+    --stardust-border: 1px solid #252533;
+    --stardust-0: #040409;
+    --stardust-1: #000000f0;
+    --stardust-2: #000;
+    --stardust-3: #040407;
+  /* Paleta de colores - Color palette */
+    --stardust-4: #d58c3a;
+    --stardust-5: #3e3e68;
+    --stardust-6: #080912;
+    --stardust-7: #1a1a36;
+    --stardust-transparent-profile: #0a0f2de8;
+  /* Fonts */
+    --stardust-t1: Poppins;
+    --stardust-t2: Roboto;
+    --stardust-t3: Calibri;
+    --stardust-n1: #9d9d9d; /* Normal text */
+    --stardust-n2: #fff; /* White text */
+    --stardust-n3: #b4b4b4; /* Black text */
+}
+ 
+/* --- Paquete de tablillas basico || Basic template pack --- */
+ 
+/* -- Generica || Generic -- */
+.stardust-tab-01 { background: var(--stardust-3); color: var(--stardust-n1); border: var(--stardust-border); box-shadow: 6px 6px 0 var(--stardust-7); margin: 25px auto; width: 530px; }
+.stardust-tab-01-a { background: var(--stardust-0); border-bottom: var(--stardust-border); display: flex; flex-wrap: wrap; align-content: center; align-items: center; justify-content: center; padding: 20px; text-align: center; min-height: 150px; }
+.stardust-tab-01-a h1 { font: 700 40px / 1em var(--stardust-t1); color: var(--stardust-5); text-shadow: 1px 1px var(--stardust-3); margin-bottom: 0!important; }
+.stardust-tab-01-a h2 { border-top: var(--stardust-border); color: var(--stardust-n3); display: inline!important; font: 800 italic 13px / 1em var(--stardust-t2); text-transform: lowercase; letter-spacing: 1.5px; margin: 2px 0 0!important; padding: 0 10px!important; width: auto!important; }
+.stardust-tab-01-b { padding: 25px; }
+.stardust-tab-01-b h1 { border-bottom: 4px solid var(--stardust-4); color: var(--stardust-5); font: 600 20px / 1em var(--stardust-t1); padding-bottom: 5px!important; }
+.stardust-tab-01-b h2 { color: var(--stardust-7); font: 600 15px / 1em var(--stardust-t2); }
+.stardust-tab-01-b h2:before { color: var(--stardust-4); content: "\e9e4"; font: 12px 'cappuccicons'; margin-right: 3px; }
+ 
+/* -- Registro || PB Face Claim -- */
+.stardust-tab-registro { display: flex; flex-wrap: wrap; align-content: baseline; margin-bottom: -10px; }
+.stardust-tab-registro div { background: var(--stardust-3); border: var(--stardust-border); box-sizing: border-box; flex-grow: 1; margin-bottom: 10px; width: 200px; }
+.stardust-tab-registro h2 { background: var(--stardust-0); border-bottom: var(--stardust-border); font-size: 20px!important; padding: 10px!important; margin-bottom: 5px!important; }
+.stardust-tab-registro scroll { font-size: 11px; line-height: 1.3em; display: block; overflow: auto; padding-right: 5px; margin: 12px; height: 170px; }
+.stardust-tab-registro ::-webkit-scrollbar-thumb, .stardust-tab-registro ::-webkit-scrollbar-track, .stardust-tab-registro ::-webkit-scrollbar { border-color: var(--stardust-3)!important; }
+.stardust-tab-registro div:nth-of-type(even) { margin-left: 10px; }
+ 
+/* -- Movimientos administrativos || Administrative movements -- */
+.stardust-tab-02 { background: var(--stardust-3); color: var(--stardust-n1); border: var(--stardust-border); box-shadow: 6px 6px 0 var(--stardust-7); margin: 25px auto; width: 430px; } 
+.stardust-tab-02-a { background: var(--stardust-0); border-bottom: 5px solid var(--stardust-7); box-sizing: border-box; position: relative; padding: 25px; text-align: center; height: 100px; display: flex; flex-wrap: wrap; align-content: center; align-items: center; justify-content: center; overflow: hidden; }
+.stardust-tab-02-a i { color: var(--stardust-7); display: block; font-size: 90px; position: absolute; opacity: .2; } 
+.stardust-tab-02-a h1 { font: 700 30px / 1em var(--stardust-t1); color: var(--stardust-5); text-shadow: 1px 1px var(--stardust-3); } 
+.stardust-tab-02-b { padding: 30px; }
+ 
+/* --- */
+.anita-estelar h1, .anita-estelar h2 { box-sizing: border-box; display: block; position: relative; margin: 0; padding: 0; width: 100%; }
+.anita-estelar h1 { z-index: 1; }
+.stardust-tab-01 br, .stardust-tab-02 br, .stardust-tab-registro div br  {display: none;}
+.stardust-tab-01-b br, .stardust-tab-02-b br, .stardust-tab-registro div scroll br { display: block; }
+ 
+/* ///////////////////////// ESTRUCTURA DEL FORO COMPLETO || COMPLETE FORUM STRUCTURE ///////////////////////// */
+ 
+/* --- FONDO DEL FORO || BACKGROUND FORUM  --- */
+body { background: linear-gradient(90.11deg,var(--stardust-6) 0.11%,var(--stardust-5) 53.14%,var(--stardust-6) 99.92%); background-attachment: fixed; background-position: center; background-size: cover; color: var(--stardust-n1); text-align: justify; margin: 0!important; padding: 0!important; }
+/* --- FORMA DEL FORO || FORM FORUM --- */
+#wrap { background-color: var(--stardust-0); border: var(--stardust-border); margin: 0 auto; padding: 5px; min-width: var(--wsize); max-width: var(--wsize); width: var(--wsize); }
+ 
+/* --- NAVEGACION || NAVIGATION --- */
+.star-navegacion { background: var(--stardust-1); border: var(--stardust-border); box-sizing: border-box; backdrop-filter: blur(10px); display: flex; flex-wrap: wrap; align-content: center; align-items: center; margin: 0 -6px; position: fixed; top: -1px; width: calc(12px + var(--wsize)); z-index: 99; }
+/* - Avatar y nombre del foro || Avatar and name forum - */
+.star-navegacion-a { background: var(--stardust-6); display: flex; flex-wrap: wrap; align-content: center; align-items: center; padding: 10px; min-width: 300px; }
+.star-navegacion-b { display: block; background: var(--stardust-6); border: var(--stardust-border); border-radius: 100%; margin-right: 12px; padding: 5px; position: relative; overflow: hidden; }
+.star-navegacion-b img { background: var(--stardust-0); border-radius: 100%; object-fit: cover; padding: 2px; height: 55px; width: 55px; }
+.star-navegacion-c { font: 700 22px / 1 var(--stardust-t1); flex-grow: 1; color: var(--stardust-n2); width: 100px; } 
+.star-navegacion-c n { display: block; font: 500 12px / 1 var(--stardust-t2); text-transform: uppercase; margin-top: 2px; width: 100%; } 
+.star-navegacion-c n i { color: var(--stardust-4); }
+/* - Menu - */
+.star-navegacion-d { font: 800 10px / 1 var(--stardust-t1)!important; text-transform: uppercase; letter-spacing: .5px; position: absolute; right: 10px; width: 760px; }
+.star-navegacion-d a { color: var(--stardust-n3)!important; } ul.navlinks { font-weight: 800; }
+.star-navegacion-d ul { text-align: right; line-height: 1; } 
+ 
+/* -- IMAGEN PRINCIPAL || MAIN BANNER -- */
+.star-head-top { background-image: var(--img-1); background-size: cover; display: flex; align-items: center; justify-content: center; text-align: center; margin-top: 91px; position: relative; height: 440px; width: calc(var(--wsize)-100px); }
+.star-head-top-a { backdrop-filter: blur(4px); border: var(--stardust-border); padding: 30px; text-shadow: 5px 5px #1c1c1c; width: 450px; }
+.star-head-top n { display: block; background: var(--stardust-6); box-sizing: border-box; font: 400 13px var(--stardust-t1); text-transform: uppercase; text-shadow: none; letter-spacing: 3px; padding: 8px 40px; width: 100%; }
+.star-head-top-a, .star-head-top-a a { color: var(--stardust-n2); } .star-head-top a { font: 800 75px / 1em var(--stardust-t1); }
+ 
+/* ///////////////////////// TABLON DEL FORO || BOARD INDEX ///////////////////////// */
+ 
+.star-tablon { display: flex; flex-wrap: wrap; align-content: baseline; }
+.star-tablon * { box-sizing: border-box; position: relative; overflow: hidden; }
+ 
+/* -- Encabezados || Top Header -- */
+.star-tablon-t div { display: flex; flex-wrap: wrap; align-items: center; align-content: center; }
+.star-tablon-t div:after { background: var(--stardust-7); content: ""; display: block; position: absolute; right: 0; height: 5px; width: 80%; }
+.star-tablon-t h1, .star-tablon-t h2 { background: var(--stardust-0); display: block; text-transform: uppercase; padding: 0 12px 0 5px !important; z-index: 1; }
+.star-tablon-t h1 { color: var(--stardust-n3); font: 400 26px / 1em var(--stardust-t1); letter-spacing: -1px; } .star-tablon-t b { color: var(--stardust-5); font-style: italic; }
+.star-tablon-t h2 { font: 700 13px / 1 var(--stardust-t2); color: var(--stardust-n1); letter-spacing: 1px; margin-top: 2px; width: 100%; }
+ 
+/* -- Nombre de usuario + titulo || Username + title -- */
+.star-tablon-a { background: var(--stardust-6); color: var(--stardust-n2); display: flex; flex-wrap: wrap; align-content: center; align-items: center; padding: 18px; margin: 10px 0; width: 100%; }
+.star-tablon-a1 { font: 500 15px / 1em var(--stardust-t2); overflow: initial!important; } .star-tablon-a2 { font: 700 18px / 1em var(--stardust-t1); position: absolute!important; right: 18px; text-transform: uppercase; }
+.star-tablon-a1 a { color: var(--stardust-4); font-weight: 900; }
+ 
+/* -- Bienvenida + Imagen + Frase || Welcome + Image + Phrase -- */
+.star-tablon-b { border-right: var(--stardust-border); padding-right: 10px; width: 450px; }
+.star-tablon-b2 { background-image: var(--img-2); background-size: cover; border: 5px solid var(--stardust-3); outline: var(--stardust-border); margin: 8px 1px 5px; height: 200px; width: 437px; }
+.star-tablon-b3 { background: var(--stardust-5); font: 500 12px / 1em var(--stardust-t1); color: var(--stardust-n2); padding: 10px; text-align: center; text-transform: uppercase; letter-spacing: .3px; }
+ 
+/* -- Caja de texto + Staff || Box text + Staff -- */
+.star-tablon-c { margin: 0 10px; width: 300px; }
+/* - Caja de texto || Box text - */
+.star-tablon-c1 { font: 11px / 1.3em var(--stardust-t2); overflow: auto; padding-right: 5px; height: 100px; }
+/* - Titulo || Title - */
+.star-tablon-c .star-tablon-t { border-top: 10px solid var(--stardust-6); margin: 10px 0; padding-top: 10px; }
+.star-tablon-c .star-tablon-t h1 { font-size: 20px; } .star-tablon-c .star-tablon-t div { justify-content: right; }
+.star-tablon-c .star-tablon-t div:after { left: 0; } .star-tablon-c .star-tablon-t { margin: 10px 0; }
+.star-tablon-c .star-tablon-t h1, .star-tablon-c .star-tablon-t h2 { padding-right: 5px!important; padding-left: 12px!important; }
+/* - Staff - */
+.star-tablon-c2, .star-tablon-c3 { display: flex; flex-wrap: wrap; align-content: center; align-items: center; } .star-tablon-c2 img:hover { border-color: var(--stardust-5); }
+.star-tablon-c2 img { border: 5px solid var(--stardust-3); object-fit: cover; outline: var(--stardust-border); margin: 1px 5px; height: 50px; width: 50px; }
+.star-tablon-c3 { height: 59px; } .star-tablon-c3 i { color: var(--stardust-5); font-size: 80px; transform: rotate(-7deg); text-shadow: 0 0 3px var(--stardust-3); opacity: .2; } 
+.star-tablon-c3 div { flex-grow: 1; text-align: right; }
+.star-tablon-c3 div m { display: block; font: 800 25px / 1em var(--stardust-t1); color: var(--stardust-5); text-shadow: 2px 0px var(--stardust-3); width: 100%; }
+.star-tablon-c3 div n { font: 500 17px / 1 var(--stardust-t1); color: var(--stardust-n3); text-transform: uppercase; letter-spacing: 4px; } 
+ 
+/* -- Ultimos temas + Links rapidos || Recent topics + Fast links -- */
+.star-tablon-d { flex-grow: 1; width: 300px; } 
+/* - Ultimos temas || Recent topics */
+.star-topics-top { display: flex; flex-wrap: wrap; align-content: baseline; height: 190px; }
+.star-topics-topA { left: -72px; position: absolute; top: 72px; transform: rotate(-90deg); height: 47px; width: 191px; }
+.star-topics-topA h1 { font-size: 20px; }
+.star-topics-topB { flex-grow: 1; margin-left: 47px; height: 100%; }
+.star-topics-topC { overflow: auto!important; height: 100%; }
+.star-tpA { background: var(--stardust-3); border: var(--stardust-border); border-radius: 5px; padding: 6px; margin-bottom: 7px; } .star-tpA:last-child { margin-bottom: 0; }
+a.star-tpAt { font: 700 13px / 1.1em var(--stardust-t1); } .star-tpB { font: 400 12px / 1 var(--stardust-t2); margin-top: 2px; }
+/* - Links Rapidos || Fast links - */
+.star-tablon-d1 { background: var(--stardust-5); display: flex; flex-wrap: wrap; align-content: center; align-items: center; margin-top: 5px; padding: 5px; height: 91px; }
+.star-tablon-d1 a { background: var(--stardust-0); border-radius: 3px; color: var(--stardust-5); font: 800 10px / 1 var(--stardust-t1); flex-grow: 1; margin: 4px; padding: 5px; text-align: center; text-transform: uppercase; width: 100px; }
+.star-tablon-d1 a:hover { background: var(--stardust-3); color: var(--stardust-4); }
+ 
+/* /////////////////////////////////// CATEGORIAS Y SUBFOROS || CATEGORIES AND SUBFORUMS /////////////////////////////////////// */
+ 
+/* - Categorias || Category - */
+.stardust-category-a { background: var(--stardust-6); display: flex; align-items: center; padding: 30px; margin: 2px 0 5px; min-height: 100px; } 
+.stardust-category-b h2 { border-bottom: 3px solid var(--stardust-5); font: 700 45px / 1 var(--stardust-t1); color: var(--stardust-n2); text-transform: uppercase; text-shadow: 2px 0 var(--stardust-n3); }
+.stardust-category-b h2::first-letter { color: var(--stardust-4); }
+ 
+/* - Cuerpo de los subforos || Body subforum - */
+.stardust-wrap-subforo { display: flex; flex-wrap: wrap; align-content: baseline; overflow: hidden; margin-bottom: 5px; height: 191px; width: 100%; }
+.stardust-wrap-subforo * { box-sizing: border-box; position: relative; overflow: hidden; }
+.stardust-subforo-b img, .stardust-subforo-c img { object-fit: cover; }
+ 
+/* - 1er modulo: nombre del subforo || 1th module: subforum name - */
+.stardust-subforo-a { background: var(--stardust-6); font: 800 26px / 1 var(--stardust-t1); display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; margin-right: 5px; width: 325px; }
+.stardust-subforo-a a { color: var(--stardust-n2); overflow: initial; }
+ 
+/* - 2do modulo: Descripcion de los subforos + Conteo + Links || 2nd module: Description of subforum + Count + Links - */
+.stardust-subforo-b { border-right: var(--stardust-border); flex-grow: 1; padding-right: 10px; width: 350px; }
+/* Descripcion de los subforos || Description of subforum */
+.stardust-subforo-b1 { display: flex; flex-wrap: wrap; height: 105px; margin-bottom: 5px; }
+.stardust-img-description { border: 5px solid var(--stardust-3); outline: var(--stardust-border); margin: 1px; height: calc(-2px + 100%); width: 270px; }
+.stardust-img-description img { height: 100%; width: 100%; }
+.stardust-description { font: 400 13px / 1.2em var(--stardust-t2); flex-grow: 1; overflow: auto!important; padding-right: 5px; margin: 5px 0 0 10px; height: 95px; width: 100px; }
+/* Conteo || Count */
+.stardust-subforo-b2 { display: flex; flex-wrap: wrap; font: 700 14px / 1 var(--stardust-t1); color: var(--stardust-n2); text-align: center; text-transform: uppercase; text-shadow: 0 0 2px black; }
+.stardust-subforo-b2 div { background: var(--stardust-5); flex-grow: 1; padding: 10px; width: 100px; } 
+.stardust-subforo-b2 div:nth-of-type(2) { background: var(--stardust-4); margin-left: 10px; }
+.stardust-subforo-b2 div span { margin-left: 3px; }
+/* Links */
+.stardust-img-description.links { width: 120px; }
+.stardust-link-description { margin-left: 5px; height: 100%; overflow: auto; padding-right: 2px; width: 150px; }
+.stardust-link-description a { background: var(--stardust-6); color: var(--stardust-n2); font: 500 12px / 1 var(--stardust-t1); display: block; margin-bottom: 6px; padding: 5px; width: 100%; }
+.stardust-link-description a:last-child { margin: 0; }
+ 
+/* - 3er modulo: Avatar del posteante || 3rd module: Last Avatar - */
+.stardust-subforo-c img { border: 5px solid var(--stardust-3); outline: var(--stardust-border); margin: 1px 6px; height: 142px; width: 142px; }
+ 
+/* - 4to modulo: Icono || 4th module: Icono - */
+.stardust-subforo-d { background-color: var(--stardust-5); display: flex; align-items: center; justify-content: center; height: 144px; width: 75px; }
+.stardust-subforo-d1 { height: 50px; width: 50px; }
+ 
+/* - 5to modulo: Ultimo mensaje || 5th module: Last post - */
+.stardust-subforo-e { background: var(--stardust-6); color: var(--stardust-n2); font: 500 13px / 1em var(--stardust-t2); margin-top: 5px; padding: 12px; text-transform: uppercase; width: 100%; }
+ 
+/* ////////////////////////////////////////// ESTADISTICAS || STATISTICS ////////////////////////////////////////// */
+ 
+/* - Titulo de las estadisticas || Title of Statistics - */
+.star-stadistic.star-tablon .stardust-category-a { width: 100%; }
+.star-stadistic scroll { display: block; overflow: auto; height: 100%; }
+ 
+/* - 1er modulo: Imagen || 1th module: Image - */
+.stardust-estadisticas-a { background-image: var(--img-3); background-size: cover; border: 5px solid var(--stardust-3); outline: var(--stardust-border); margin: 1px; height: 235px; width: 380px; }
+ 
+/* - 2do modulo: Conectados + Record + Conteo || 2nd module: Online + Record + Count - */
+.stardust-estadisticas-b { border-right: var(--stardust-border); padding-right: 10px; flex-grow: 1; margin: 0 10px; width: 300px; }
+/* Conectados ahora || Online now */
+.stardust-estadisticas-b1 { background: var(--stardust-3); border: var(--stardust-border); margin: 10px 0; padding: 5px; height: 80px; }
+.stardust-estadisticas-b1 scroll { font: 500 13px / 1.3em var(--stardust-t2); }
+/* Record User */
+.stardust-estadisticas-b2 { background: var(--stardust-5); color: var(--stardust-n2); font: 500 11px / 1.3em var(--stardust-t1); padding: 5px 10px; text-align: center; text-transform: uppercase; height: 40px; }
+/* Conteo || Count */
+.stardust-estadisticas-b3 { display: flex; flex-wrap: wrap; align-content: baseline; margin-top: 10px; width: 100%; }
+.stardust-estadisticas-b3 div { background: var(--stardust-7); color: var(--stardust-n2); font: 400 14px / 1 var(--stardust-t1); text-transform: uppercase; display: flex; align-items: center; text-align: center; justify-content: center; flex-grow: 1; text-shadow: 1px 1px #1c1c1c; height: 46px; width: 100px; }
+.stardust-estadisticas-b3 div strong { margin-right: 5px; } .stardust-estadisticas-b3 div:last-child { margin-left: 10px; }
+ 
+/* - 3er modulo: Ultimos conectados + Leyenda + Ultimo miembro || 3rd module: Last connected + Legend + Last member - */
+.stardust-estadisticas-c { width: 330px; }
+/* Ultimos conectados || Last connected */
+.stardust-estadisticas-c1 { background: var(--stardust-3); border: var(--stardust-border); margin: 10px 0; padding: 5px; height: 74px; }
+.stardust-estadisticas-c1 scroll { font: 14px / 1.15em var(--stardust-t1); text-transform: uppercase; }
+/* Leyenda || Legend */
+.stardust-estadisticas-c2 { background: var(--stardust-5); padding: 5px 15px; } .stardust-estadisticas-c2 ul#picture_legend { display: flex; flex-wrap: wrap; }
+.stardust-estadisticas-c2 li { display: flex!important; flex-wrap: wrap; align-items: center; flex-grow: 1; margin: 0!important; width: 50px; }
+.stardust-estadisticas-c2 li:after { background: var(--stardust-3); display: block; content: " "; margin-left: 5px; height: 1px; width: 66%; }
+.stardust-estadisticas-c2 li:last-child { flex-grow: 0; width: auto; }
+.stardust-estadisticas-c2 img { object-fit: cover; height: 27px; width: 27px; }
+/* Ultimo miembro || Last member */
+.star-stadistic m { text-transform: uppercase; } 
+.star-stadistic n { letter-spacing: 0!important; text-transform: none!important; }
+ 
+/* - 4to modulo: Grupos || 4th module: Groups - */
+.stardust-estadisticas-e.groups { display: flex; flex-wrap: wrap; margin-top: 5px; width: 100%; }
+.stardust-estadisticas-e.groups a { background: var(--group); color: var(--stardust-n2); font: 700 14px / 1 var(--stardust-t1); flex-grow: 1; display: block; margin: 5px 5px 0; padding: 15px; text-transform: uppercase; text-align: center; text-shadow: 1px 1px black; width: 200px; }
+ 
+/* ////////////////////////////////////////// AFILIADOS FOOTER ////////////////////////////////////////// */
+ 
+.ac-afiliadosfooter .stardust-footer2 { display: flex; flex-wrap: wrap; overflow: hidden; justify-content: center; align-items: center; border-top: 10px solid var(--stardust-5); padding-top: 10px; }
+.stardust-footer2 ::-webkit-scrollbar-thumb, .stardust-footer2 ::-webkit-scrollbar-track, .stardust-footer2 ::-webkit-scrollbar { border-color: var(--stardust-0)!important; }
+.stardust-footer2 img { -moz-transition: all 1s ease-in-out; -webkit-filter: grayscale(60%); -webkit-transition: all 1s ease-in-out; opacity: .8; border: 3px solid var(--stardust-3); outline: var(--stardust-border); object-fit: cover; }
+.stardust-footer2 img:hover  { -webkit-filter: grayscale(0%); opacity: 1; }
+.stardust-footer2-sister { width: 312px; }
+.stardust-footer2-sister img { margin: 1px 5px 0; height: 145px; width: 88px; }
+.stardust-footer2-elites { flex-grow: 1; width: 260px; margin: 0 10px; }
+.stardust-footer2-elites img { margin: 3px; height: 40px; width: 40px; }
+.stardust-footer2-credits { border-left: var(--stardust-border); padding: 0 33px; width: 185px; }
+.stardust-footer2-credits span { display: block; text-align: center; color: var(--stardust-4); font-size: 80px; }
+.stardust-footer2-credits-credits { font: 10px monospace; letter-spacing: -.5px; }
+.stardust-footer2-credits-scroll { padding-right: 5px; overflow: auto; height: 72px; }
+.stardust-footer2-credits-credits a { font-weight: 900; color: var(--stardust-7); }
+ 
+/* ////////////////////////////////////////// FIN DE LAS AF FOOTER ////////////////////////////////////////// */
+ 
+/* ///////////////////////////////////////////// LISTADO DE TEMAS || LIST OF TOPICS ///////////////////////////////////////////// */
+ 
+/* - Caja madre || Box mother - */
+.forumbg .h3 { background: var(--stardust-6); border: 0; color: var(--stardust-n2); font-size: 17px; padding: 15px; margin-top: 15px; letter-spacing: .5px; text-shadow: none; }
+ 
+/* - Listado de titulos || Title List -  */
+.stardust-linss { border-bottom: var(--stardust-border); display: flex; flex-wrap: wrap; align-content: center; align-items: center; font: 500 13px var(--stardust-t1); padding-bottom: 8px; margin-bottom: 10px; }
+.stardust-linss div { width: 50%; } .stardust-linss.right { border: 0; padding: 0; margin: 0; justify-content: right; text-align: right; } .bblinea { margin-bottom: 12px!important; }
+ 
+/* -- Cuerpo || Body -- */
+.stardust-tp { display: flex; flex-wrap: wrap; align-content: center; align-items: center; border-left: 15px solid var(--stardust-5); box-sizing: border-box; font: 400 14px / 1em var(--stardust-t2); margin-bottom: 10px; height: 80px; }
+.stardust-tp * { box-sizing: border-box; position: relative; overflow: hidden; }
+.stardust-tp b { text-transform: uppercase; }
+ 
+/* - Icono || Icon - */
+.stardust-tpicon { background-position: center; background-repeat: no-repeat; border-right: var(--stardust-border); padding: 6px; height: 100%; width: 70px; }
+ 
+/* - Titulo del tema, autor del tema, vistos, respuestas || Title of the topic, author of the topic, view, replies- */
+.stardust-topics { flex-grow: 1; padding: 5px 10px; width: 350px; }
+.stardust-nontopics { text-align: left; border-bottom: var(--stardust-border); padding-bottom: 4px; } .stardust-nontopics a { font-weight: 700; }
+.stardust-autor { display: flex; flex-wrap: wrap; align-items: center; font-size: 11px; padding: 5px 0; text-transform: uppercase; }
+.stardust-autor i { color: var(--stardust-4); margin: 0 8px; }
+.stardust-rnumber { display: flex; align-items: center; }
+.stardust-rnumber b { color: var(--stardust-5); display: block; letter-spacing: 1.2px; font-weight: 800!important; margin-right: 1px; width: 100%; }
+ 
+/* Avatar */
+.stardust-lastpost-avatar { border-left: var(--stardust-border); padding-left: 10px; margin-left: 15px; margin-right: 5px; }
+.stardust-lastpost-avatar img { border: 5px solid var(--stardust-3); outline: var(--stardust-border); object-fit: cover; margin: 1px; height: 60px; width: 60px; }
+ 
+/* - Ultimo posteador, fecha || Last poster, date - */
+.stardust-lastpost-sts { font-size: 12px; line-height: 1.2em; text-align: right; padding: 0 5px; width: 250px; }
+.stardust-lastpost-sts b { text-transform: none!important; display: block; }
+ 
+/* - Espacio de la navegacion || Navigation area - */
+.action-box { border-top: var(--stardust-border); border-bottom: var(--stardust-border); padding-top: 8px; margin-bottom: 10px; }
+.stardust-viewforum_body { height: 33px; margin-top: 5px; margin-bottom: 5px; margin-left: 8px; position: relative; }
+.topic-actions { margin: 0!important; } div#sort-box { margin: 0 0 0.5em; }
+.stardust-topic-actions { background: var(--stardust-6); color: var(--stardust-4); font: 500 12px / 1 var(--stardust-t1); padding: 14px; margin-bottom: 10px; }
+.stardust-topic-actions a { color: var(--stardust-n2); }
+div#stardust-bottom-forum { display: flex; flex-wrap: wrap; align-content: baseline; }
+div#stardust-bottom-forum * { box-sizing: border-box; position: relative; overflow: hidden; }
+div#stardust-permission { margin-right: 5px; margin-bottom: 10px; flex-grow: 1; width: 300px; } div#stardust-permission:last-child { margin: 0; }
+div#stardust-permission div:nth-of-type(2) {text-align: center; padding: 12px; }
+.stardust-cigarras { font: 500 11px / 1 var(--stardust-t2); text-transform: uppercase; width: 510px!important; } 
+.stardust-cigarras img { height: 15px; width: 15px; }
+.stardust-cigarras div:nth-of-type(2) { padding: 4px 0 0!important; text-align: left!important; } 
+div#stardust-permission .h3 { background: var(--stardust-5); font-size: 13px; text-align: center; padding: 10px!important; margin: 0!important; }
+ 
+/* ///////////////////////// ESTRUCTURA DEL PERFIL Y TEMAS  - LA APARIENCIA BÁSICA || PROFILE STRUCTURE AND THEMES - THE BASIC APPEARANCE ///////////////////////// */
+ 
+/* -- Encabezado || Topic Header -- */
+.stardust-page-tittle { background-color: var(--stardust-5); background-blend-mode: multiply; background-image: var(--img-4); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; position: relative; margin-bottom: 1px; min-height: 100px; width: calc(var(--wsize)-100px); width: 100%; } 
+.stardust-page-tittle-a { backdrop-filter: blur(4px); border: var(--stardust-border); font: 800 25px / 1em var(--stardust-t1); padding: 15px 30px; text-shadow: 3px 3px var(--stardust-2); }
+.stardust-page-tittle a { color: var(--stardust-n2)!important; }
+ 
+/* -- Icono + Titulo + Fecha + Botones || Icon + Title + Date post + Edit buttons -- */
+.stardust-topic-header { background-color: var(--stardust-6); border: var(--stardust-border); display: flex; flex-wrap: wrap; align-content: center; align-items: center; padding: 15px 20px; height: 130px; margin: 5px 0; position: relative; overflow: hidden; width: 100%; }
+.stardust-topic-header:after { content: "\ec73"; color: var(--stardust-4); font: 300px 'cappuccicons'; position: absolute; opacity: .1; right: 130px; } .stardust-topic-header * { z-index: 1; }
+/* Icono || Icon */
+.stardust-topic-icono { outline: var(--stardust-border); display: flex; align-items: center; justify-content: center; margin-left: 15px; padding: 5px; height: 120px; width: 120px; }
+.stardust-topic-icono img { border: 2px solid var(--stardust-3); outline: var(--stardust-border); object-fit: cover; height: 100px; width: 100px; } 
+.stardust-topic-icono, .stardust-topic-icono img { border-radius: 100%; }
+/* Titulo || Title */
+.stardust-topic-header-b { display: flex; flex-wrap: wrap; align-content: center; align-items: center; color: var(--stardust-n2); flex-grow: 1; position: relative; text-shadow: 2px 2px var(--stardust-2); width: 400px; }
+.stardust-topic-header-b:after { background: var(--stardust-7); content: ""; display: block; position: absolute; right: 0; height: 5px; width: 100%; } 
+.star-tema-tittle { background: var(--stardust-6); position: relative; z-index: 2!important; }
+.stardust-topic-header-b a { font: 400 26px / 1em var(--stardust-t1); letter-spacing: -1px; padding-right: 15px; color: var(--stardust-n2); }
+/* Fecha || Date post */
+.stardust-topic-author { font: 500 13px / 1 var(--stardust-t2); margin-top: 2px; text-transform: uppercase; }
+.stardust-topic-author i { color: var(--stardust-4); margin-right: 3px; }
+/* Botones || Edit buttons */
+.stardust-topic-edit { position: absolute; top: 10px; left: 10px; }
+.stardust-topic-edit ul { margin: 0!important; }
+ 
+/* -- Contenido del post || Post content -- */
+.post { padding: 0!important; } .post .inner { display: flex; flex-wrap: wrap; align-content: baseline; flex-direction: row-reverse; }
+.postbody { background: var(--stardust-3); border: var(--stardust-border); flex-grow: 1; min-width: 700px; margin-bottom: 5px; } .estrella.postbody { margin-left: 5px; margin-bottom: 0; width: 700px; }
+.postbody .content { font-size: 13px; padding: 15px; }
+/* - Leyenda de edicion || Editing legend - */
+div#stardust-editinfo { font-weight: 700; text-align: right; font-style: italic; padding: 6px 10px 0; }
+ 
+/* -- Perfil || Profile -- */
+.postprofile { background-attachment: fixed; background-color: var(--stardust-6); background-image: var(--img-5); background-blend-mode: multiply; background-size: cover; background-position: center; box-sizing: border-box; color: var(--stardust-n2); margin: 0 0 0 16px !important; border: var(--stardust-border); padding: 15px; width: 332px; }
+.postprofile:before { content: " "; border-left: 15px solid var(--stardust-5); outline: var(--stardust-border); display: block; position: absolute; top: 0px; left: -16px; height: 100%; }
+/* Nombre de usuario, rango || Username, rank */
+.stardust-tprofile-one { background: var(--stardust-3); border: var(--stardust-border); padding: 10px; margin-bottom: 15px; text-align: center; } 
+.stardust-tprofile-name { font: 700 20px / 1 var(--stardust-t1); padding-bottom: 3px; }
+.stardust-tprofile-rank { border-top: var(--stardust-border); font: 500 11px / 1 var(--stardust-t1); color: var(--stardust-n1); text-transform: uppercase; padding-top: 3px; }
+/* Avatar */
+.stardust-tprofile-avatar { box-sizing: border-box; position: relative; margin-bottom: 15px; height: 460px; width: 300px; } 
+.stardust-tprofile-avatar img { border: 5px solid var(--stardust-3); outline: var(--stardust-border); object-fit: cover; height: 450px; width: 290px; }
+/* Informacion del perfil || Profile information */
+.stardust-tprofile-info { background: var(--stardust-transparent-profile); backdrop-filter: blur(4px); box-sizing: border-box; padding: 20px; position: absolute; top: 5px; left: 5px; opacity: 0; transition: 800ms all ease; overflow: hidden; height: calc(-10px + 100%); width: calc(-10px + 100%); }
+.stardust-tprofile-avatar:hover .stardust-tprofile-info { opacity: 1; transition: 800ms all ease; }
+.stardust-tprofile-info2 { position: relative; right: -200px; overflow: auto; opacity: 0; height: 100%; transition: 1.5s all ease; } .stardust-tprofile-info2 .postprofile-field-label span { font-size: 0; }
+.stardust-tprofile-info2 .postprofile-field-label span span { display: inline!important; border-bottom: 2px solid var(--stardust-7); font: 500 15px / 1 var(--stardust-t2); color: var(--stardust-n2)!important; padding-bottom: 1px; }
+.stardust-tprofile-info2 .postprofile-field-label span span:before { color: var(--stardust-4); content: "\ec9b"; font: 100 11px 'cappuccicons'; margin-right: 2px; }
+.stardust-tprofile-info2 .profile_field { border-left: 5px solid var(--stardust-3); margin-bottom: 15px; padding: 5px 10px; position: relative; } 
+.stardust-tprofile-info2 .profile_field:last-child { padding-bottom: 0!important; margin-bottom: 0!important; }
+.stardust-tprofile-info2 .postprofile-field-content { font: 400 12px / 1em var(--stardust-t1); margin-top: 8px; } 
+.stardust-tprofile-avatar:hover .stardust-tprofile-info2 { opacity: 2; right: 0; transition: 1s all ease; }
+.stardust-tprofile-info2 .profile_field:after { content: " "; display: block; height: 1px; width: 100%; background: #fff; position: absolute; bottom: -7px; margin-left: -15px; } 
+ 
+/* - Contacto del perfil || Contact profile - */
+.personal-contact { background: var(--stardust-3); border: var(--stardust-border); padding: 15px; text-align: center; }
+.personal-contact img { margin: 0 5px; } 
+ 
+/* - Spoiler, Code and Quote - */
+.spoiler_content.hidden, blockquote, dl.codebox, dl.codebox code { font: 12px / 1.35em var(--stardust-t2); }
+blockquote, dl.codebox { background: var(--stardust-1); border: var(--stardust-border); box-shadow: 6px 6px 0 var(--stardust-7); margin: 24px; padding: 11px; }
+blockquote cite, dl.codebox dt { font: 700 10px var(--stardust-t2); letter-spacing: 1px; border-bottom: var(--stardust-border); margin-bottom: 8px; padding: 8px; text-transform: uppercase; }
+dl.codebox code { padding-right: 5px; max-height: 100px; overflow: auto; }  dl.codebox.hidecode { padding: 12px; }
+blockquote div { margin-left: 0; position: relative; } dl.codebox.hidecode dt { display: none; }
+.spoiler_content.hidden, dl.codebox code, blockquote cite, dl.codebox dt, .content blockquote { color: var(--stardust-n1)!important; }
+.spoiler_content.hidden, dl.codebox code { height: auto; margin: 0; white-space: normal; }
+.spoiler_content.hidden { padding-top: 19px; }
+ 
+/* ///////////////////////// PERFIL SIMPLE || SIMPLE PROFILE ///////////////////////// */
+ 
+/* --- Caja que engloba al perfil || Mother box --- */
+.stardust-simple-profile { display: flex; flex-wrap: wrap; align-content: baseline; background: var(--stardust-1); border: var(--stardust-border); position: relative; overflow: hidden; margin: 25px; }
+.stardust-simple-profile * { box-sizing: border-box; position: relative; overflow: hidden; }
+ 
+/* - Avatar - */
+.stardust-simple-profile-a { background: var(--stardust-6); outline: var(--stardust-border); padding: 28px; margin-right: 1px; text-align: center; height: 520px; width: 360px; }
+.stardust-simple-profile-a img { background: var(--stardust-3); border: var(--stardust-border); box-sizing: content-box; object-fit: cover; padding: 5px; height: 450px; width: 290px; }
+ 
+/* - Nombre de usuario + Rango + Icono + Informacion + Contacto ||  Username + Rank + Icon + Information + Contact - */
+.stardust-simple-profile-b { border-right: var(--stardust-border); flex-grow: 1; height: 520px; width: 400px; }
+/* Nombre de usuario + Rango + Icono || Username + Rank + Icon */
+.stardust-simple-profile-b1 { background: var(--stardust-3); border-bottom: var(--stardust-border); display: flex; height: 150px; padding: 0 20px; }
+.stardust-simple-header { display: flex; flex-wrap: wrap; align-content: center; align-items: center; position: relative; width: 100%; } 
+.stardust-simple-header #stard-titulo-campos { display: none; } 
+.stardust-simple-header:after {background: var(--stardust-7);content: "";display: block;position: absolute;left: 0;height: 5px;width: 77%;} 
+.stardust-simple-header-b {display: flex;flex-wrap: wrap;align-content: center;align-items: center;color: var(--stardust-n2);flex-grow: 1;position: relative; width: 400px;}
+.star-simple-tittle {background: var(--stardust-3);z-index: 2;} 
+.star-simple-tittle a { font: 400 35px / 1em var(--stardust-t1); letter-spacing: -1px; padding-right: 15px; color: var(--stardust-5); }
+.stardust-simple-rank { font: 700 13px / 1 var(--stardust-t2); color: var(--stardust-n1); margin-top: 2px; text-transform: uppercase; } 
+.stardust-simple-rank i { font-size: 12px; color: var(--stardust-4); margin-right: 3px; }
+.stardust-simple-icono { outline: var(--stardust-border); display: flex; align-items: center; justify-content: center; margin-left: 15px; margin-right: 1px; padding: 5px; position: relative; height: 120px; width: 120px; z-index: 5; } 
+.stardust-simple-icono .field_uneditable img { border: 2px solid var(--stardust-3); outline: var(--stardust-border); object-fit: cover; height: 100px; width: 100px; }
+.stardust-simple-icono, .stardust-simple-icono img { border-radius: 100%; } 
+.stardust-simple-icono .ajax-profil_edit { position: absolute; left: 7px; top: 7px; }
+ 
+/* Informacion || Information */
+.stardust-simple-profile-b2 { border: var(--stardust-border); margin: 20px; height: 192px; }
+.stard-profile-winfo { overflow: auto!important; height: 190px; }
+.stard-profile-info { display: flex; flex-wrap: wrap; align-content: baseline; padding-top: 5px; margin-right: 10px; }
+.stard-profile-info .stard-campo { background: var(--stardust-0); border: var(--stardust-border); flex-grow: 1; margin: 5px 0 5px 10px; padding: 10px; width: 150px; } 
+.stard-profile-info div#stard-titulo-campos span { color: var(--stardust-5)!important; font: 700 13px / 1 var(--stardust-t1); text-align: left; }
+.stard-profile-info div#stard-datos-campos { font: 400 13px / 1em var(--stardust-t2); margin-top: 2px; } .stard-profile-info div#stard-titulo-campos { font-size: 0; }
+ 
+/* En linea + Ultima visita || Online + Last visit */
+.stardust-simple-profile-b3 { display: flex; flex-wrap: wrap; border: var(--stardust-border); margin: 0 20px; height: 43px; } 
+.stardust-simple-profile-b3 > div { display: flex; align-items: center; flex-wrap: wrap; align-content: center; height: 100%; }
+.stardust-simple-online { background: var(--stardust-5); border-right: var(--stardust-border); font: 600 15px / 1 var(--stardust-t2); color: var(--stardust-n2); padding: 8px; width: 200px; } 
+.stardust-simple-lastvisit { flex-grow: 1; font: 500 13px / 1em var(--stardust-t2); padding: 8px; justify-content: center; text-align: center; width: 300px; } 
+.stardust-simple-lastvisit span { display: block; font-size: 11px; color: var(--stardust-4); text-transform: uppercase; width: 100%; }
+ 
+/* Contacto || Contact */
+.stardust-simple-profile-b4 { background: var(--stardust-0); border: var(--stardust-border); display: flex; flex-wrap: wrap; align-content: center; align-items: center; justify-content: center; text-align: center; padding: 10px; margin: 20px; height: 55px; }
+.stardust-simple-profile-b4 > div { margin: 0 10px; }
+ 
+/* - Barra de estadisticas || -*/
+.stardust-simple-profile-c { background: var(--stardust-7); display: flex; flex-wrap: wrap; align-content: end; align-items: end; justify-content: center; text-align: center; padding: 15px; width: 95px; }
+.stardust-simple-profile-c span { position: absolute; color: var(--stardust-n2); font-size: 50px; top: 15px; }
+.stardust-simple-profile-c > div { text-align: center; margin-top: 15px; text-transform: uppercase; }
+.stardust-simple-profile-c a i { color: var(--stardust-4); display: block; font-size: 20px; margin-bottom: 5px; text-shadow: 2px 2px 0 var(--stardust-5); }
+.stardust-simple-profile-c a { color: var(--stardust-n2); font: 500 12px / 1 var(--stardust-t1); }
+ 
+/* ////////////////////////////////////////// CODIGOS VARIOS PARA PERSONALIZAR || VARIOUS CODES TO CUSTOMIZE ////////////////////////////////////////// */
+ 
+/* - Transicion en todos los links || Transition on all links - */
+a, a:hover, * { text-decoration: none!important; -webkit-transition: all 0.5s ease-out; -webkit-transition: all 0.5s ease-out; -moz-transition: all 0.5s ease-out; -o-transition: all 0.5s ease-out; }
+ 
+/* - Informaciones || Information - */
+#cp-main h1, .h3, h1.page-title { border-bottom: 8px solid var(--stardust-5); color: var(--stardust-4); font: 700 25px / 1em var(--stardust-t1); margin: 0 auto 7px; padding: 18px 5px; text-transform: uppercase; text-shadow: 1px 1px var(--stardust-3); }
+#cp-main h1 a, .h3 a, h1.page-title a { color: var(--stardust-4)!important; } ul { color: var(--stardust-n1)!important; }
+ 
+/* - Espacio del buscar || Search space - */
+.search-box { margin: 0!important; } .search-box input.button2 { margin-left: 8px!important; }
+.search-box button { background: var(--stardust-0); border: var(--stardust-border); color: var(--stardust-n2)!important; font-size: 15px; height: 26px; line-height: 35px; margin: 0 0 0 10px; width: 26px; }
+.inputbox, input[type="text"], select { background: var(--stardust-1)!important; border: var(--stardust-border); color: var(--stardust-n1); padding: 5px 10px; }
+ 
+/* - Scroll - */
+::-webkit-scrollbar { background-color: var(--stardust-6); border: 4px solid var(--stardust-2); height: 9px; width: 9px; }
+::-webkit-scrollbar-thumb { background-color: var(--stardust-5); border: 3px solid var(--stardust-2); height: auto; width: 5px; }
+ 
+/* - Seleccionar de color || Select color- */
+::selection { background: var(--stardust-4); }
+ 
+/* - Miembros estandar || Standard members - */
+.topic-actions input.inputbox.tiny { width: 41%; }
+thead { background: var(--stardust-2); padding: 4px; }
+table.table1 thead th { color: var(--stardust-n2); font: 700 10px var(--stardust-t2); padding: 7px 8px; }
+ 
+/* - Editor - */
+.sceditor-container, .sceditor-container div, div.sceditor-dropdown, div.sceditor-dropdown div { z-index: 0!important; }
+.sceditor-container{ border:var(--stardust-border)!important; background:var(--stardust-0)!important; border-radius:3px!important; }
+.sceditor-toolbar { padding: 10px!important; border-radius:1px 1px 0 0!important; border-bottom:var(--stardust-border)!important; text-align: center; background:var(--stardust-3)!important; }
+.sceditor-group { background: var(--stardust-3)!important; border: 0px!important; border-radius: 3px!important; }
+.sceditor-button { text-indent: 0!important; margin:2px; }
+.sceditor-button, .sceditor-button div { display: block; opacity: 0.8; }
+.sceditor-button:hover, .sceditor-button.hover, .sceditor-button.active{ background:var(--stardust-1)!important; box-shadow:0 0 transparent!important; }
+.sceditor-container textarea { color: var(--stardust-n1)!important; }
+ 
+/* - Preview - */
+div#preview .h3 { font-size: 1em; margin: 0!important; padding: 12px; } div#preview .postbody { width: auto!important; }
+.postbody h3 { border-bottom: var(--stardust-border); font: 700 1.4em / 1em var(--stardust-t2); padding: 10px; margin: 0; }
+.postbody p.author { margin: 0!important; padding: 0.5em 0.5em 0!important; }
+ 
+/* - Formularios || Forms - */
+.inputbox { background-color: var(--stardust-0); border: var(--stardust-border); color: var(--stardust-n1); cursor: text; font: 400 12px var(--stardust-t3); padding: 5px 10px; }
+input.tiny, select.tiny { width: 136px!important; margin-right: -5px; }
+input.inputbox, select.inputbox { width: 76%; outline: 0; }
+textarea.inputbox { width: 85%; outline: 0; }
+ 
+/* - Botones de previsualizacion || Preview buttons - */
+a.button1, a.button2, button.button2, input.button, input.button1, input.button2 { background: var(--stardust-7); border: var(--stardust-border)!important; color: var(--stardust-n2)!important; font: 400 12px var(--stardust-t2); overflow: visible; padding: 6px 8px 5px!important; text-transform: uppercase; width: auto!important; }
+.buttons { margin: 0; } fieldset.submit-buttons input { vertical-align: middle; margin-right: 5px; }
+ 
+/* - Botones del paginado de los temas || Buttons of the topic pagination - */
+.pagination span a, .pagination span a:active, .pagination span a:link, .pagination span a:visited { color: var(--stardust-n1); border: var(--stardust-border); }
+.pagination span a, .pagination span a:active, .pagination span a:link, .pagination span a:visited, .pagination span strong { font-size: .9em; font-weight: 400; line-height: 1.5em; margin: 0 2px; padding: 3px; text-decoration: none; }
+.pagination span strong { background-color: var(--stardust-2); color: var(--stardust-n2); }
+ 
+/* - Parte baja del foro personalizada || Customized lower part of the forum - */
+.copyright { padding: 0!important; margin: 10px 0 1px!important; font: 400 12px var(--stardust-t2); letter-spacing: 1.5px; text-transform: uppercase; }
+#page-footer ul.linklist { font: 600 12px var(--stardust-t2); margin-left: -12px; padding: 10px; position: relative; top: 5px; }
+#page-footer ul.linklist li { line-height: 100%; padding-left: 10px; }
+ 
+/* - Pagina de busqueda || Search box - */
+.overview { background: var(--stardust-0); border: var(--stardust-border); padding: 15px; left: -85px!important; }
+ 
+/* Mensajeria privada || Private messaging */
+ul#privmsgs-menu { background: var(--stardust-5); font: 600 16px / 1em var(--stardust-t1); text-transform: uppercase; padding: 30px; margin-bottom: 10px; }
+ul#privmsgs-menu, ul#privmsgs-menu a { color: var(--stardust-n2)!important; } ul#privmsgs-menu a { font-weight: 300; }
+ 
+/* ////////////////////////////////////////// NO ELIMINAR ESTO || DO NOT DELETE THIS ////////////////////////////////////////// */
+ 
+/* Eliminar zonas - Delete spaces */
+#content-container div#left, .star-navegacion-d li:nth-of-type(2), .star-navegacion-d li:nth-of-type(3), .star-navegacion-d li:nth-of-type(4), .stardust-estadisticas-b1 br, .stardust-tprofile-info2 .profile_field:last-child:after, .stardust-subforo-e br, .stardust-estadisticas-c2 li:last-child:after, .stardust-topic-icono .postprofile-field-label, .post span.corners-top, .post span.corners-bottom, .panel span.corners-top, .panel span.corners-bottom, .navbar span.corners-top, .navbar span.corners-bottom { display: none; }
+body h1, body h2, .forumbg, .panel { padding: 0; margin: 0; }
+.stardust-wrap-subforo ::-webkit-scrollbar-thumb, .stardust-wrap-subforo ::-webkit-scrollbar-track, .stardust-wrap-subforo ::-webkit-scrollbar, .star-tablon ::-webkit-scrollbar-thumb, .star-tablon ::-webkit-scrollbar-track, .star-tablon ::-webkit-scrollbar { border-color: var(--stardust-0)!important; }
+.stardust-simple-profile-b2 ::-webkit-scrollbar-thumb, .stardust-simple-profile-b2 ::-webkit-scrollbar-track, .stardust-simple-profile-b2 ::-webkit-scrollbar { border-color: var(--stardust-3)!important; }
